@@ -24,9 +24,9 @@ The sustainable scale-up of evidence-based maternal nutrition interventions, inc
 
 This project presents an integrated maternal nutrition readiness assessment and implementation decision-support framework designed to identify health systems constraints, assess implementation preparedness and translate assessment findings into prioritised technical assistance and corrective actions.
 
-Using a synthetic dataset comprising 500 assessment records across 20 health facilities in Tanzania, Ethiopia and Rwanda, the project applies health systems assessment, descriptive analytics, implementation bottleneck analysis, evidence completeness assessment and results-based prioritisation to examine readiness for maternal nutrition intervention scale-up.
+Using a synthetic dataset comprising 500 assessment records across 20 health facilities in Tanzania, Ethiopia and Rwanda, the project applies health systems assessment, descriptive analytics, implementation bottleneck analysis, evidence completeness assessment and results-based prioritization to examine readiness for maternal nutrition intervention scale-up.
 
-The analytical framework is operationalised through an interactive, three-page Power BI dashboard that supports strategic oversight, diagnostic analysis and implementation action planning.
+The analytical framework is operationalized through an interactive, three-page Power BI dashboard that supports strategic oversight, diagnostic analysis and implementation action planning.
 
 The assessment demonstrates an illustrative overall readiness index of approximately 50.7%, with 143 critical implementation gaps, representing 31.2% of valid assessments. These findings highlight the importance of differentiated technical assistance, targeted systems strengthening and systematic evidence verification before expanding maternal nutrition interventions.
 
@@ -73,7 +73,7 @@ To develop an evidence-informed analytical and decision-support framework for as
 
 4. Assess evidence completeness and identify areas requiring additional verification.
 
-5. Develop a differentiated technical assistance prioritisation framework based on implementation readiness and critical gap burden.
+5. Develop a differentiated technical assistance prioritization framework based on implementation readiness and critical gap burden.
 
 6. Translate assessment findings into actionable recommendations, stakeholder responsibilities and phased implementation roadmaps.
 
@@ -88,7 +88,7 @@ The dashboard designed to address the following strategic and operational questi
 | Programme management question | Decision supported |
 |---|---|
 | How prepared are assessed health systems to scale maternal nutrition interventions? | Strategic implementation planning |
-| Which health systems domains demonstrate the lowest readiness? | Prioritisation of systems strengthening investments |
+| Which health systems domains demonstrate the lowest readiness? | Prioritization of systems strengthening investments |
 | Which implementation indicators represent the most significant bottlenecks? | Targeted technical review and corrective action |
 | How does readiness vary across countries and facilities? | Context-specific implementation support |
 | How does MMS-related readiness compare with calcium-related readiness? | Intervention-specific technical assistance |
@@ -226,9 +226,17 @@ Diagnostic assessment of critical implementation gaps, facility-level constraint
 
 ### Page 3 — Technical Assistance and Implementation Action Plan
 
-Translation of assessment findings into prioritised corrective actions, stakeholder responsibilities and phased implementation roadmaps.
+Translation of assessment findings into prioritized corrective actions, stakeholder responsibilities and phased implementation roadmaps.
 
 ## Explore the Project
+
+## Explore the Project
+
+| Project Resource | Description | Access |
+|---|---|---|
+| Executive Dashboard PDF | Complete three-page dashboard for executive review | [View PDF](Maternal_Nutrition_Readiness_Dashboard.pdf) · [Download PDF](Maternal_Nutrition_Readiness_Dashboard.pdf?raw=true) |
+| Power BI Dashboard | Interactive dashboard and underlying analytical model | [Download PBIX](maternal_and_nutrition_readness_assessment.pbix?raw=true) |
+| Synthetic Dataset | 500 maternal nutrition readiness assessment records | [View Dataset](readness.csv) · [Download CSV](readness.csv?raw=true) |
 
 - [Launch the Power BI Dashboard](maternal_and_nutrition_readness_assessment.pbix)
 - [Download the Power BI Dashboard](maternal_and_nutrition_readness_assessment.pbix?raw=true)
