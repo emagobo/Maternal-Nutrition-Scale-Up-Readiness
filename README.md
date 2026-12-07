@@ -199,8 +199,6 @@ Each assessment indicator is evaluated using an illustrative ordinal readiness s
 
 The readiness index represents the proportion of attainable assessment scores achieved across valid assessment records.
 
-**Readiness Index = Total Achieved Readiness Score ÷ Total Maximum Attainable Score for Valid Assessments × 100**
-
 Records with missing readiness scores are excluded from the readiness index denominator and assessed separately through evidence completeness indicators.
 
 ### Implementation Gap Classification
@@ -232,7 +230,7 @@ Translation of assessment findings into prioritised corrective actions, stakehol
 
 ## Explore the Project
 
-- [Download the Power BI Dashboard](dashboard/Maternal_Nutrition_Readiness.pbix)
+- [Launch the Power BI Dashboard](maternal and nutrition readness assessment.pbix)
 - [View the Dashboard PDF](reports/Maternal_Nutrition_Dashboard.pdf)
 - [Access the Synthetic Dataset](data/readness.csv)
 
