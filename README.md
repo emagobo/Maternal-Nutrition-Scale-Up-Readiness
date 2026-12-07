@@ -216,15 +216,15 @@ Records with missing readiness scores are excluded from the readiness index deno
 
 The Power BI dashboard consists of three interconnected analytical pages designed to support progressive decision-making.
 
-### Page 1 — Maternal Nutrition Scale-Up Readiness Overview
+### Page 1: Maternal Nutrition Scale-Up Readiness Overview
 
 Strategic assessment of implementation preparedness across countries, interventions and health systems domains.
 
-### Page 2 — Implementation Bottleneck Analysis
+### Page 2: Implementation Bottleneck Analysis
 
 Diagnostic assessment of critical implementation gaps, facility-level constraints and differentiated technical assistance requirements.
 
-### Page 3 — Technical Assistance and Implementation Action Plan
+### Page 3: Technical Assistance and Implementation Action Plan
 
 Translation of assessment findings into prioritized corrective actions, stakeholder responsibilities and phased implementation roadmaps.
 
@@ -238,6 +238,7 @@ Translation of assessment findings into prioritized corrective actions, stakehol
 | Power BI Dashboard | Interactive dashboard and underlying analytical model | [Download PBIX](maternal_and_nutrition_readness_assessment.pbix?raw=true) |
 | Synthetic Dataset | 500 maternal nutrition readiness assessment records | [View Dataset](readness.csv) · [Download CSV](readness.csv?raw=true) |
 
+### Page 1: Maternal Nutrition Scale-Up Readiness Overview
 
 **Strategic oversight and implementation preparedness**
 
@@ -261,7 +262,7 @@ The page enables senior programme leadership to identify broad implementation re
 
 ### Page 2 — Implementation Bottleneck Analysis
 
-**Diagnostic analytics and technical assistance prioritisation**
+**Diagnostic analytics and technical assistance prioritization**
 
 This page examines implementation constraints and identifies potential barriers to maternal nutrition intervention scale-up.
 
@@ -275,7 +276,7 @@ Principal analytical components include:
 - Critical gap rates by health systems domain.
 - MMS, calcium and shared ANC platform readiness.
 - Readiness by facility type and geographical setting.
-- Facility technical assistance prioritisation scatter plot.
+- Facility technical assistance prioritization scatter plot.
 - Facility-domain readiness heatmap.
 - Dynamic technical advisory findings.
 
@@ -297,7 +298,7 @@ Principal analytical components include:
 - Evidence verification requirements.
 - Technical assistance requirements by health systems domain.
 - Actions by responsible stakeholder.
-- Prioritised implementation action matrix.
+- Prioritized implementation action matrix.
 - Proposed implementation roadmap.
 - Technical advisory recommendations.
 
@@ -307,16 +308,16 @@ The action matrix connects assessment findings with specific implementation resp
 
 ---
 
-## 9. Technical Assistance Prioritisation Framework
+## 9. Technical Assistance Prioritization Framework
 
-A differentiated facility prioritisation model was developed using two analytical dimensions:
+A differentiated facility prioritization model was developed using two analytical dimensions:
 
 - Overall facility readiness index.
 - Facility critical gap rate.
 
 Evidence completeness serves as an additional decision safeguard.
 
-### Facility Prioritisation Matrix
+### Facility Prioritization Matrix
 
 | Readiness index | Critical gap rate | Technical assistance category |
 |---|---|---|
@@ -406,41 +407,41 @@ These findings are derived from synthetic assessment data and demonstrate analyt
 
 ---
 
-## 11. Strategic Technical Advisory Recommendations
+## Strategic Technical Advisory Recommendations
 
-### 11.1 Strengthen government-led implementation governance
+### Strengthen government-led implementation governance
 
 Support clear institutional responsibilities, technical working group coordination, stakeholder alignment and accountability arrangements for maternal nutrition implementation.
 
-### 11.2 Reinforce ANC service delivery platforms
+### Reinforce ANC service delivery platforms
 
 Prioritise integration of maternal nutrition interventions into routine ANC workflows, provider mentorship, clinical implementation guidance, nutrition counselling and continuous quality improvement.
 
-### 11.3 Apply differentiated technical assistance
+### Apply differentiated technical assistance
 
 Allocate implementation support according to facility readiness, critical gap burden and evidence completeness.
 
 Avoid uniform technical assistance approaches that do not reflect facility-specific implementation needs.
 
-### 11.4 Strengthen commodity management systems
+### Strengthen commodity management systems
 
 Review commodity forecasting, procurement, stock monitoring, distribution and replenishment processes where assessment findings indicate implementation constraints.
 
-### 11.5 Improve sustainable implementation financing
+### Improve sustainable implementation financing
 
 Support implementation costing, resource mobilisation, budget integration and alignment of financing arrangements with routine maternal health systems.
 
-### 11.6 Strengthen monitoring, evaluation and implementation learning
+### Strengthen monitoring, evaluation and implementation learning
 
 Improve assessment evidence completeness, routine performance monitoring, indicator definitions, data quality assurance and documentation of implementation lessons.
 
-### 11.7 Promote women-centred implementation approaches
+### Promote women-centred implementation approaches
 
 Ensure that maternal nutrition implementation planning considers service accessibility, nutrition counselling quality, supplementation adherence, community engagement and feedback from women receiving ANC services.
 
 ---
 
-## 12. Proposed Implementation Roadmap
+## Proposed Implementation Roadmap
 
 The project incorporates a phased implementation roadmap to translate assessment findings into structured technical assistance.
 
@@ -454,26 +455,26 @@ Implementation sequencing should be adapted to country context, government prior
 
 ---
 
-## 13. Stakeholder Engagement and Implementation Accountability
+## Stakeholder Engagement and Implementation Accountability
 
-The framework recognises that sustainable maternal nutrition scale-up requires coordinated contributions from multiple health systems stakeholders.
+The framework recognizes that sustainable maternal nutrition scale-up requires coordinated contributions from multiple health systems stakeholders.
 
 | Stakeholder | Proposed implementation responsibility |
 |---|---|
-| Ministry of Health | Policy leadership, technical guidance, national coordination and resource mobilisation |
+| Ministry of Health | Policy leadership, technical guidance, national coordination and resource mobilization |
 | Subnational health management teams | Implementation oversight, supportive supervision and performance review |
 | Health facility management | Facility-level corrective action implementation and accountability |
 | Healthcare providers | Quality ANC delivery, maternal nutrition counselling and supplementation support |
 | Implementing partners | Technical assistance, capacity strengthening and implementation support |
 | Supply chain stakeholders | Commodity forecasting, procurement, distribution and stock management |
 | Monitoring and evaluation teams | Data quality assurance, evidence verification and implementation learning |
-| Community stakeholders | Community engagement, service utilisation and adherence support |
+| Community stakeholders | Community engagement, service utilization and adherence support |
 
-The prioritised implementation action matrix connects identified gaps with proposed actions and responsible stakeholders to strengthen operational accountability.
+The prioritized implementation action matrix connects identified gaps with proposed actions and responsible stakeholders to strengthen operational accountability.
 
 ---
 
-## 14. Technical Implementation
+## Technical Implementation
 
 ### Technology Stack
 
@@ -531,7 +532,7 @@ These measures enable the dashboard to translate assessment records into managem
 
 ---
 
-## 15. Data Quality Assurance
+## Data Quality Assurance
 
 Data quality and analytical integrity were incorporated into the assessment framework.
 
@@ -551,7 +552,7 @@ The distinction between missing evidence and poor implementation performance is 
 
 ---
 
-## 16. Programme Management and Technical Value
+## Programme Management and Technical Value
 
 The project demonstrates the application of data analytics to maternal nutrition implementation management across several technical competency areas.
 
@@ -575,7 +576,7 @@ Rather than presenting readiness scores in isolation, the framework connects ass
 
 ---
 
-## 17. Project Limitations
+## Project Limitations
 
 The following limitations should be considered when interpreting the assessment:
 
@@ -601,7 +602,7 @@ The framework is intended to demonstrate technical and analytical capabilities a
 
 ---
 
-## 18. Potential for Real-World Application
+## Potential for Real-World Application
 
 With validated programme data and context-specific assessment criteria, the framework could be adapted to support:
 
@@ -620,7 +621,7 @@ Future enhancements could incorporate longitudinal readiness assessments, implem
 
 ---
 
-## 19. Project Deliverables
+## Project Deliverables
 
 The completed project comprises the following principal components:
 
@@ -635,17 +636,9 @@ The completed project comprises the following principal components:
 | Implementation roadmap | Immediate, short-term and medium-term implementation priorities |
 | Executive project documentation | Methodology, findings, recommendations and limitations |
 
-### Dashboard Previews
-
-**Page 1: Maternal Nutrition Scale-Up Readiness Overview**
-
-**Page 2: Implementation Bottleneck Analysis**
-
-**Page 3: Technical Assistance and Implementation Action Plan**
-
 ---
 
-## 20. Conclusion
+## Conclusion
 
 Sustainable maternal nutrition intervention scale-up requires a comprehensive understanding of health systems readiness, implementation constraints, institutional capabilities and programme delivery environments.
 
@@ -657,7 +650,7 @@ Its broader value lies in demonstrating the integration of maternal and newborn 
 
 ---
 
-## 21. Author
+## Author
 
 **Dr. Elisha Magobo**
 
@@ -685,6 +678,6 @@ All assessment records are synthetic. Country and facility case studies are used
 
 The readiness scoring methodology, technical assistance thresholds, analytical findings and proposed implementation actions are illustrative.
 
-This project is not affiliated with, commissioned by, endorsed by or representative of Nutrition International, the NOURISH programme or any participating government or implementing organisation.
+This project is not affiliated with, commissioned by, endorsed by or representative of Nutrition International, the NOURISH programme or any participating government or implementing organization.
 
 **Independent Technical Portfolio | Synthetic Assessment Data | Illustrative Technical Assistance Framework **
