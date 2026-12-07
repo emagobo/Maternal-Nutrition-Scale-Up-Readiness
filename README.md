@@ -61,7 +61,7 @@ This project was developed to demonstrate such an approach, with particular rele
 
 ### Overall Objective
 
-To develop an evidence-informed analytical and decision-support framework for assessing health systems readiness, identifying implementation bottlenecks and prioritising technical assistance for sustainable maternal nutrition intervention scale-up.
+To develop an evidence-informed analytical and decision-support framework for assessing health systems readiness, identifying implementation bottlenecks and prioritizing technical assistance for sustainable maternal nutrition intervention scale-up.
 
 ### Specific Objectives
 
@@ -238,10 +238,6 @@ Translation of assessment findings into prioritized corrective actions, stakehol
 | Power BI Dashboard | Interactive dashboard and underlying analytical model | [Download PBIX](maternal_and_nutrition_readness_assessment.pbix?raw=true) |
 | Synthetic Dataset | 500 maternal nutrition readiness assessment records | [View Dataset](readness.csv) · [Download CSV](readness.csv?raw=true) |
 
-- [Launch the Power BI Dashboard](maternal_and_nutrition_readness_assessment.pbix)
-- [Download the Power BI Dashboard](maternal_and_nutrition_readness_assessment.pbix?raw=true)
-- [View the Dashboard PDF](Maternal_Nutrition_Readiness_Dashboard.pdf)
-- [Access the Synthetic Dataset](readness.csv)
 
 **Strategic oversight and implementation preparedness**
 
