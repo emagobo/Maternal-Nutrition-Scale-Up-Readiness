@@ -231,7 +231,8 @@ Translation of assessment findings into prioritised corrective actions, stakehol
 ## Explore the Project
 
 - [Launch the Power BI Dashboard](maternal_and_nutrition_readness_assessment.pbix)
-- [View the Dashboard PDF](Maternal_Nutrition_Readiness_Dashboard)
+- [Download the Power BI Dashboard](maternal_and_nutrition_readness_assessment.pbix?raw=true)
+- [View the Dashboard PDF](Maternal_Nutrition_Readiness_Dashboard.pdf)
 - [Access the Synthetic Dataset](readness.csv)
 
 **Strategic oversight and implementation preparedness**
