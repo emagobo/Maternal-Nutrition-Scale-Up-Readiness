@@ -3,11 +3,17 @@
 ### A Health Systems Readiness, Implementation Bottleneck and Technical Assistance Decision-Support Framework for Scaling Multiple Micronutrient and Calcium Supplementation in Africa
 
 **Author:** Dr. Elisha Magobo
+
 **Discipline:** Maternal, Newborn and Child Health | Public Health Nutrition | Health Systems Strengthening | Data Analytics
+
 **Geographical scope:** Tanzania, Ethiopia and Rwanda
+
 **Project type:** Independent Technical Portfolio
+
 **Project status:** Completed
+
 **Analytical platform:** Microsoft Power BI
+
 **Data classification:** Synthetic Assessment Data
 
 ---
